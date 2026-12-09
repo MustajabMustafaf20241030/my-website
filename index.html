@@ -1,15 +1,51 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Website</title>
-</head>
-<body>
-    <h1>Welcome to My Portfolio</h1>
-    <p>This is version 2 of my website.</p>
-    <button>Contact Me</button>
-    <p>My website is now hosted on GitHub.</p>
-</body>
 
+    <title>My Portfolio</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Connect JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1 id="welcome-heading">Welcome to My Portfolio</h1>
+        <p>This is version 2 of my website.</p>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Hello! Welcome to my personal portfolio website.</p>
+        </section>
+
+        <section id="projects">
+            <h2>My Projects</h2>
+            <p>Here you can explore my work and projects.</p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <p>Feel free to get in touch with me.</p>
+
+            <button type="button" id="change-heading">
+                Change Heading
+            </button>
+        </section>
+    </main>
+
+    <footer>
+        <p>My website is hosted on GitHub.</p>
+        <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+    </footer>
+
+</body>
 </html>
